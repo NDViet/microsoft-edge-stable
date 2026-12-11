@@ -1,5 +1,8 @@
 matrix:
   browser:
+    '159':
+      EDGE_VERSION: microsoft-edge-stable=159.0.4402.55-1
+      EDGE_PACKAGE_VERSION: 159.0.4402.55-1
     '158':
       EDGE_VERSION: microsoft-edge-stable=158.0.4370.61-1
       EDGE_PACKAGE_VERSION: 158.0.4370.61-1
